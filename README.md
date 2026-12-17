@@ -19,6 +19,7 @@ I'm a first-year Computer Engineering student at Islamic Azad University of Yazd
 
 ## 📫 Connect with Me
 
+- **Email:** [ar.azadfar@iau.ir](mailto:ar.azadfar@iau.ir)
 - **LinkedIn:** [linkedin.com/in/armanaz44](https://www.linkedin.com/in/armanaz44/)
 - **Telegram channel:** [t.me/ArmanAZPC](https://t.me/ArmanAZPC)
 - **Instagram:** [@armanaz.44](https://www.instagram.com/armanaz.44/)
