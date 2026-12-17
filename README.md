@@ -7,7 +7,6 @@ I'm a first-year Computer Engineering student at Islamic Azad University of Yazd
 - **[FA Persian Extension](https://addons.mozilla.org/en-US/firefox/addon/fa_persian_extension/)** — A browser extension for Firefox, available on Mozilla Add-ons.
 - **AZ Downloader** — A Telegram bot: [@AZdownloaderbot](https://t.me/AZdownloaderbot)
 - **Magic Shop** — A Telegram bot: [@Magicshop0613_bot](https://t.me/Magicshop0613_bot)
-- **SpotiFa** — A personal project I'm building and improving.
 
 ## 🛠️ Tech I Use & I'm Learning
 
