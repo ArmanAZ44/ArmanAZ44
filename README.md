@@ -1,10 +1,10 @@
 # Hi, I'm Arman Az 👋
 
-### Computer Engineering Student | Learning Python | Building projects with AI
+### Computer Engineering Student | Learning Python | Building Telegram bots & browser extensions
 
 ## About
 
-I'm a first-year Computer Engineering student at Islamic Azad University of Yazd, based in Yazd, Iran. I'm currently learning Python and programming fundamentals, and I build practical projects with AI assistance while I learn.
+I'm a first-year Computer Engineering student at Islamic Azad University of Yazd, based in Yazd, Iran. I'm currently learning Python and programming fundamentals and building practical projects while learning.
 
 ## 🚀 Projects
 
