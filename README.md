@@ -1,10 +1,10 @@
 # Hi, I'm Arman Az 👋
 
-### Computer Engineering Student | Building Telegram bots, browser extensions & AI tools
+### Computer Engineering Student | Learning Python | Building projects with AI
 
 ## About
 
-I'm a first-year Computer Engineering student at Islamic Azad University of Yazd, based in Yazd, Iran. I'm interested in computers and artificial intelligence, and I enjoy building practical tools — from Telegram bots and browser extensions to AI-powered projects.
+I'm a 19-year-old first-year Computer Engineering student at Islamic Azad University of Yazd, based in Yazd, Iran. I'm currently learning Python and programming fundamentals, and I build practical projects with AI assistance while I learn.
 
 ## 🚀 Projects
 
@@ -12,9 +12,10 @@ I'm a first-year Computer Engineering student at Islamic Azad University of Yazd
 - **AZ Downloader** — A Telegram bot I build and maintain: [@AZdownloaderbot](https://t.me/AZdownloaderbot)
 - **Magic Shop** — A Telegram bot project: [@Magicshop0613_bot](https://t.me/Magicshop0613_bot)
 
-## 🛠️ Tech Stack
+## 🌱 Currently Learning
 
-- **Languages:** Python • C++ • TypeScript • HTML
+- **Python** (learning)
+- **Programming fundamentals**
 
 ## 📫 Connect with Me
 
