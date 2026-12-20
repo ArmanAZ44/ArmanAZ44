@@ -9,7 +9,6 @@
 [![Telegram Channel](https://img.shields.io/badge/Telegram-@ArmanAZPC-29a1d9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117)](https://t.me/ArmanAZPC)
 [![GitHub](https://img.shields.io/badge/GitHub-ArmanAZ44-58a6ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/ArmanAZ44)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-armanaz44-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/armanaz44/)
-[![Email](https://img.shields.io/badge/Email-ar.azadfar@iau.ir-1f6feb?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:ar.azadfar@iau.ir)
 
 </div>
 
