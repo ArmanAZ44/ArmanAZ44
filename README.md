@@ -1,32 +1,35 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Arman Az — Computer Engineering student, Python, browser extensions and Telegram bots" width="100%">
+  <img src="assets/banner.png" alt="Arman Az — Computer Engineering Student | Learning Python | Building Telegram bots & browser extensions" width="100%">
 </div>
+
+<br>
 
 <div align="center">
 
-[![Telegram Channel](https://img.shields.io/badge/Telegram-ArmanAZPC-29a1d9?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ArmanAZPC)
-[![GitHub](https://img.shields.io/badge/GitHub-ArmanAZ44-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArmanAZ44)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-armanaz44-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armanaz44/)
-[![Email](https://img.shields.io/badge/Email-ar.azadfar%40iau.ir-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ar.azadfar@iau.ir)
+[![Telegram Channel](https://img.shields.io/badge/Telegram-@ArmanAZPC-29a1d9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117)](https://t.me/ArmanAZPC)
+[![GitHub](https://img.shields.io/badge/GitHub-ArmanAZ44-58a6ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/ArmanAZ44)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-armanaz44-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/armanaz44/)
+[![Email](https://img.shields.io/badge/Email-ar.azadfar@iau.ir-1f6feb?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:ar.azadfar@iau.ir)
 
 </div>
 
 ---
 
-## 👋 About me
+## 🧭 &nbsp;About me
 
-I'm **Arman Az** ([@ArmanAZ44](https://github.com/ArmanAZ44)), a first-year **Computer Engineering** student at Islamic Azad University of Yazd, based in **Yazd, Iran**.
+I'm **Arman Az** ([@ArmanAZ44](https://github.com/ArmanAZ44)) — a first-year **Computer Engineering** student at Islamic Azad University of Yazd, based in **Yazd, Iran**.
 
-I'm learning **Python** and programming fundamentals, and in the meantime I build practical things I actually use: **browser extensions** and **Telegram bots**. Everything I publish is open source and documented — mostly in Persian, because that's who uses them.
+I learn by building. Right now I'm studying **Python** and programming fundamentals, and alongside that I build **browser extensions** and **Telegram bots** that solve small, real problems — then I document them (mostly in Persian) and publish them as open source.
 
-- 🔭 &nbsp;Currently building and maintaining **Fanotch Class Recorder** (Chrome · Edge · Firefox)
-- 🌱 &nbsp;Learning **Python** and programming fundamentals
-- 🧩 &nbsp;Interested in **browser extensions**, **Telegram bots** and clean **Persian (RTL) UI**
-- 💬 &nbsp;Reach me on **Telegram** — [@ArmanAZPC](https://t.me/ArmanAZPC)
+- 🔭 &nbsp; **Currently building** — [Fanotch Class Recorder](https://github.com/ArmanAZ44/Fanotch-Recorder), a class recorder for Chrome, Edge & Firefox
+- 🌱 &nbsp; **Currently learning** — Python · programming fundamentals
+- 🧩 &nbsp; **Interested in** — browser extensions · Telegram bots · clean Persian (RTL) UI
+- 📍 &nbsp; **Based in** — Yazd, Iran
+- 💬 &nbsp; **Say hi** — [@ArmanAZPC](https://t.me/ArmanAZPC) on Telegram
 
 ---
 
-## 🚀 Featured project
+## 🚀 &nbsp;Featured project
 
 <a href="https://github.com/ArmanAZ44/Fanotch-Recorder">
   <img src="https://raw.githubusercontent.com/ArmanAZ44/Fanotch-Recorder/main/docs/screenshots/popup-recording.png" alt="Fanotch Class Recorder popup" align="right" width="250">
@@ -34,30 +37,30 @@ I'm learning **Python** and programming fundamentals, and in the meantime I buil
 
 ### [Fanotch Class Recorder](https://github.com/ArmanAZ44/Fanotch-Recorder)
 
-A browser extension that records **Fanotch** online classes (`fanotech.ir/<class-code>`) with the quality and bitrate **you** choose — and delivers a ready-to-download file when the class ends.
+A browser extension that records **Fanotch** online classes (`fanotech.ir/<class-code>`) with the quality and bitrate **you** choose — and hands you a ready-to-download file when the class ends.
 
-- 🎚 &nbsp;**Quality:** 144p · 240p · 360p · 480p · 720p · 1080p, aspect ratio preserved
-- 📶 &nbsp;**Bitrate:** weak / medium / strong for every quality, with an estimated size per hour
-- 🎬 &nbsp;**Formats:** WebM (VP9/VP8 + Opus) and experimental MP4 (H.264/AAC)
-- 🗓 &nbsp;**Jalali timestamps:** filenames and the download page use the Persian calendar and Tehran time — e.g. `class_1405-09-29_17-42_720p_medium.webm`
-- 🦊 &nbsp;**Two separate editions:** Chromium (`tabCapture` + offscreen document) and Firefox (dedicated recorder window + `getDisplayMedia`)
-- 💾 &nbsp;**Long classes:** chunks are stored in IndexedDB as they are recorded, so memory stays low
-- 🇮🇷 &nbsp;Persian RTL interface with the Vazirmatn font, dark theme matched to the site
-
-<div align="center">
-
-[![Release](https://img.shields.io/badge/Release-v1.0.0-03b36e?style=flat-square&labelColor=202020&logo=github&logoColor=white)](https://github.com/ArmanAZ44/Fanotch-Recorder/releases/latest)
-[![Install guide](https://img.shields.io/badge/Install%20guide-Chrome%20%26%20Firefox-05935b?style=flat-square&labelColor=202020)](https://github.com/ArmanAZ44/Fanotch-Recorder/blob/main/INSTALL.md)
-[![Source](https://img.shields.io/badge/Source-JavaScript-f7df1e?style=flat-square&labelColor=202020&logo=javascript&logoColor=black)](https://github.com/ArmanAZ44/Fanotch-Recorder)
-[![License](https://img.shields.io/badge/License-MIT-05935b?style=flat-square&labelColor=202020)](https://github.com/ArmanAZ44/Fanotch-Recorder/blob/main/LICENSE)
-
-</div>
+- 🎚 &nbsp;**Quality** — 144p · 240p · 360p · 480p · 720p · 1080p, aspect ratio preserved
+- 📶 &nbsp;**Bitrate** — weak / medium / strong for every quality, with an estimated size per hour
+- 🎬 &nbsp;**Formats** — WebM (VP9/VP8 + Opus) and experimental MP4 (H.264/AAC)
+- 🗓 &nbsp;**Jalali timestamps** — filenames and the download page use the Persian calendar and Tehran time: `class_1405-09-29_17-42_720p_medium.webm`
+- 🦊 &nbsp;**Two editions** — Chromium (`tabCapture` + offscreen document) and Firefox (recorder window + `getDisplayMedia`)
+- 💾 &nbsp;**Long classes** — chunks are written to IndexedDB while recording, so memory stays low
+- 🇮🇷 &nbsp;**Persian RTL UI** — Vazirmatn font, dark theme matched to the site
 
 <br clear="right">
 
+<div align="center">
+
+[![Release](https://img.shields.io/badge/Release-v1.0.0-1f6feb?style=flat-square&labelColor=0d1117&logo=github&logoColor=white)](https://github.com/ArmanAZ44/Fanotch-Recorder/releases/latest)
+[![Install guide](https://img.shields.io/badge/Install%20guide-Chrome%20%26%20Firefox-58a6ff?style=flat-square&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotch-Recorder/blob/main/INSTALL.md)
+[![JavaScript](https://img.shields.io/badge/Built%20with-JavaScript-f7df1e?style=flat-square&labelColor=0d1117&logo=javascript&logoColor=f7df1e)](https://github.com/ArmanAZ44/Fanotch-Recorder)
+[![License](https://img.shields.io/badge/License-MIT-0a66c2?style=flat-square&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotch-Recorder/blob/main/LICENSE)
+
+</div>
+
 ---
 
-## 📦 More projects
+## 📦 &nbsp;More projects
 
 | Project | What it does | Links |
 |---|---|---|
@@ -67,7 +70,7 @@ A browser extension that records **Fanotch** online classes (`fanotech.ir/<class
 
 ---
 
-## 🧰 Tools & technologies
+## 🧰 &nbsp;Tools & technologies
 
 <div align="center">
 
@@ -75,29 +78,33 @@ A browser extension that records **Fanotch** online classes (`fanotech.ir/<class
 ![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=for-the-badge&logo=css3&logoColor=white)
-![WebExtensions](https://img.shields.io/badge/WebExtensions-MV3-03b36e?style=for-the-badge&logo=googlechrome&logoColor=white)
-![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
+
+![Chrome](https://img.shields.io/badge/Chrome-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)
+![Edge](https://img.shields.io/badge/Edge-0a66c2?style=for-the-badge&logo=microsoftedge&logoColor=white&labelColor=0d1117)
+![Firefox](https://img.shields.io/badge/Firefox-ff7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=0d1117)
+![WebExtensions](https://img.shields.io/badge/WebExtensions-MV3-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)
 
 </div>
 
 ---
 
-## 🌱 Currently learning
+## 🌱 &nbsp;Currently learning
 
-- **Python** — syntax, problem solving and small automation scripts
-- **Programming fundamentals** — data structures, algorithms and clean code
+- 🐍 &nbsp; **Python** — syntax, problem solving and small automation scripts
+- 🧠 &nbsp; **Programming fundamentals** — data structures, algorithms and clean code
 
 ---
 
-## 📫 Connect with me
+## 📫 &nbsp;Connect with me
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-@ArmanAZPC-29a1d9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/ArmanAZPC)
-[![Instagram](https://img.shields.io/badge/Instagram-@armanaz.44-e4405f?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/armanaz.44/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-armanaz44-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/armanaz44/)
-[![Email](https://img.shields.io/badge/Email-ar.azadfar@iau.ir-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ar.azadfar@iau.ir)
+[![Telegram](https://img.shields.io/badge/Telegram-@ArmanAZPC-29a1d9?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117)](https://t.me/ArmanAZPC)
+[![Instagram](https://img.shields.io/badge/Instagram-@armanaz.44-e4405f?style=flat-square&logo=instagram&logoColor=white&labelColor=0d1117)](https://www.instagram.com/armanaz.44/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-armanaz44-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/armanaz44/)
+[![Email](https://img.shields.io/badge/Email-ar.azadfar@iau.ir-1f6feb?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:ar.azadfar@iau.ir)
 
 </div>
 
