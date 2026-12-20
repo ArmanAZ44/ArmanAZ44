@@ -113,7 +113,7 @@ A browser extension that records **Fanotech** online classes (`fanotech.ir/<clas
 
 <div align="center">
 
-![Arman Az's GitHub stats](https://github-readme-stats.vercel.app/api?username=ArmanAZ44&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2ff&icon_color=7aa2ff&text_color=c9d1d9)
+![Arman Az's GitHub stats](https://github-readme-stats.vercel.app/api?username=ArmanAZ44&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2ff&icon_color=7aa2ff&text_color=c9d1d9)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ArmanAZ44&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2ff&text_color=c9d1d9)
 
 </div>
