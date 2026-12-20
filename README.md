@@ -21,7 +21,7 @@ I'm **Arman Az** ([@ArmanAZ44](https://github.com/ArmanAZ44)) — a **Computer E
 I learn by building. Right now I'm studying **Python** and programming fundamentals, and alongside that I build **browser extensions** and **Telegram bots** that solve small, real problems — then I document them (mostly in Persian) and publish them as open source.
 
 - 🎓 &nbsp; **Studying** — B.Sc. Computer Engineering @ [IAU Yazd](https://yazd.iau.ir/) · first semester
-- 🔭 &nbsp; **Currently building** — [Fanotch Class Recorder](https://github.com/ArmanAZ44/Fanotch-Recorder), a class recorder for Chrome, Edge & Firefox
+- 🔭 &nbsp; **Currently building** — [Fanotech Class Recorder](https://github.com/ArmanAZ44/Fanotech-Recorder), a class recorder for Chrome, Edge & Firefox
 - 🌱 &nbsp; **Currently learning** — Python · programming fundamentals
 - 🧩 &nbsp; **Interested in** — browser extensions · Telegram bots · clean Persian (RTL) UI
 - 📍 &nbsp; **Based in** — Yazd, Iran
@@ -50,13 +50,13 @@ I learn by building. Right now I'm studying **Python** and programming fundament
 
 ## 🚀 &nbsp;Featured project
 
-<a href="https://github.com/ArmanAZ44/Fanotch-Recorder">
-  <img src="https://raw.githubusercontent.com/ArmanAZ44/Fanotch-Recorder/main/docs/screenshots/popup-recording.png" alt="Fanotch Class Recorder popup" align="right" width="250">
+<a href="https://github.com/ArmanAZ44/Fanotech-Recorder">
+  <img src="https://raw.githubusercontent.com/ArmanAZ44/Fanotech-Recorder/main/docs/screenshots/popup-recording.png" alt="Fanotech Class Recorder popup" align="right" width="250">
 </a>
 
-### [Fanotch Class Recorder](https://github.com/ArmanAZ44/Fanotch-Recorder)
+### [Fanotech Class Recorder](https://github.com/ArmanAZ44/Fanotech-Recorder)
 
-A browser extension that records **Fanotch** online classes (`fanotech.ir/<class-code>`) with the quality and bitrate **you** choose — and hands you a ready-to-download file when the class ends.
+A browser extension that records **Fanotech** online classes (`fanotech.ir/<class-code>`) with the quality and bitrate **you** choose — and hands you a ready-to-download file when the class ends.
 
 - 🎚 &nbsp;**Quality** — 144p · 240p · 360p · 480p · 720p · 1080p, aspect ratio preserved
 - 📶 &nbsp;**Bitrate** — weak / medium / strong for every quality, with an estimated size per hour
@@ -70,10 +70,10 @@ A browser extension that records **Fanotch** online classes (`fanotech.ir/<class
 
 <div align="center">
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-1f6feb?style=flat-square&labelColor=0d1117&logo=github&logoColor=white)](https://github.com/ArmanAZ44/Fanotch-Recorder/releases/latest)
-[![Install guide](https://img.shields.io/badge/Install%20guide-Chrome%20%26%20Firefox-58a6ff?style=flat-square&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotch-Recorder/blob/main/INSTALL.md)
-[![JavaScript](https://img.shields.io/badge/Built%20with-JavaScript-f7df1e?style=flat-square&labelColor=0d1117&logo=javascript&logoColor=f7df1e)](https://github.com/ArmanAZ44/Fanotch-Recorder)
-[![License](https://img.shields.io/badge/License-MIT-0a66c2?style=flat-square&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotch-Recorder/blob/main/LICENSE)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-1f6feb?style=flat-square&labelColor=0d1117&logo=github&logoColor=white)](https://github.com/ArmanAZ44/Fanotech-Recorder/releases/latest)
+[![Install guide](https://img.shields.io/badge/Install%20guide-Chrome%20%26%20Firefox-58a6ff?style=flat-square&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotech-Recorder/blob/main/INSTALL.md)
+[![JavaScript](https://img.shields.io/badge/Built%20with-JavaScript-f7df1e?style=flat-square&labelColor=0d1117&logo=javascript&logoColor=f7df1e)](https://github.com/ArmanAZ44/Fanotech-Recorder)
+[![License](https://img.shields.io/badge/License-MIT-0a66c2?style=flat-square&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotech-Recorder/blob/main/LICENSE)
 
 </div>
 
