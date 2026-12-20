@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Arman Az — Computer Engineering Student | Learning Python | Building Telegram bots & browser extensions" width="100%">
+  <img src="assets/banner.png" alt="Arman Az — Computer Engineering student at Islamic Azad University of Yazd" width="100%">
 </div>
 
 <br>
@@ -16,15 +16,35 @@
 
 ## 🧭 &nbsp;About me
 
-I'm **Arman Az** ([@ArmanAZ44](https://github.com/ArmanAZ44)) — a first-year **Computer Engineering** student at Islamic Azad University of Yazd, based in **Yazd, Iran**.
+I'm **Arman Az** ([@ArmanAZ44](https://github.com/ArmanAZ44)) — a **Computer Engineering** student at **Islamic Azad University of Yazd (IAU Yazd)**, based in **Yazd, Iran**. I started my degree in **December 2026** and I'm currently in my **first semester**.
 
 I learn by building. Right now I'm studying **Python** and programming fundamentals, and alongside that I build **browser extensions** and **Telegram bots** that solve small, real problems — then I document them (mostly in Persian) and publish them as open source.
 
+- 🎓 &nbsp; **Studying** — B.Sc. Computer Engineering @ [IAU Yazd](https://yazd.iau.ir/) · first semester
 - 🔭 &nbsp; **Currently building** — [Fanotch Class Recorder](https://github.com/ArmanAZ44/Fanotch-Recorder), a class recorder for Chrome, Edge & Firefox
 - 🌱 &nbsp; **Currently learning** — Python · programming fundamentals
 - 🧩 &nbsp; **Interested in** — browser extensions · Telegram bots · clean Persian (RTL) UI
 - 📍 &nbsp; **Based in** — Yazd, Iran
 - 💬 &nbsp; **Say hi** — [@ArmanAZPC](https://t.me/ArmanAZPC) on Telegram
+
+<p dir="rtl" align="right">
+  <sub>دانشجوی ترم اول مهندسی کامپیوتر دانشگاه آزاد اسلامی یزد — از دسامبر ۲۰۲۶ شروع کردم و با ساختن یاد می‌گیرم: پایتون، ربات‌های تلگرام و افزونه‌های مرورگر.</sub>
+</p>
+
+---
+
+## 🎓 &nbsp;Education
+
+<img src="assets/iau-yazd-badge.png" alt="Islamic Azad University of Yazd" width="122" align="right">
+
+### B.Sc. Computer Engineering
+**[Islamic Azad University of Yazd (IAU Yazd)](https://yazd.iau.ir/)** · Yazd, Iran
+
+- 🗓 &nbsp; **Started** — December 2026
+- 📚 &nbsp; **Status** — First semester · currently studying
+- 🎯 &nbsp; **Focus** — Python · programming fundamentals · problem solving
+
+<br clear="right">
 
 ---
 
@@ -89,6 +109,17 @@ A browser extension that records **Fanotch** online classes (`fanotech.ir/<class
 
 ---
 
+## 📊 &nbsp;GitHub at a glance
+
+<div align="center">
+
+![Arman Az's GitHub stats](https://github-readme-stats.vercel.app/api?username=ArmanAZ44&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2ff&icon_color=7aa2ff&text_color=c9d1d9)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ArmanAZ44&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2ff&text_color=c9d1d9)
+
+</div>
+
+---
+
 ## 🌱 &nbsp;Currently learning
 
 - 🐍 &nbsp; **Python** — syntax, problem solving and small automation scripts
@@ -108,5 +139,5 @@ A browser extension that records **Fanotch** online classes (`fanotech.ir/<class
 </div>
 
 <div align="center">
-  <sub>Yazd, Iran · Building small tools that make studying and everyday life a little easier.</sub>
+  <sub>Yazd, Iran · Computer Engineering student at IAU Yazd · Building small tools that make studying and everyday life a little easier.</sub>
 </div>
