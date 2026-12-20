@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Arman Az — Computer Engineering student, Python, browser extensions and Telegram bots">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172a22"/>
+      <stop offset="0.55" stop-color="#0d1714"/>
+      <stop offset="1" stop-color="#080e0c"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2bd08f" stop-opacity="0.45"/>
+      <stop offset="0.5" stop-color="#2bd08f" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#03b36e" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#03b36e" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#03b36e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-r" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#97deb8" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#97deb8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-red" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5061" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ff5061" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1fd08a"/>
+      <stop offset="0.6" stop-color="#03b36e"/>
+      <stop offset="1" stop-color="#02945b"/>
+    </linearGradient>
+    <linearGradient id="mono" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17382c"/>
+      <stop offset="1" stop-color="#0b1612"/>
+    </linearGradient>
+    <pattern id="lattice" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0H46M0 0V46" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1" fill="none"/>
+    </pattern>
+    <clipPath id="inner"><rect x="14" y="14" width="1172" height="252" rx="30"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="280" fill="#060a09"/>
+  <rect x="14" y="14" width="1172" height="252" rx="30" fill="url(#bg)"/>
+  <g clip-path="url(#inner)">
+    <rect x="14" y="14" width="1172" height="252" fill="url(#lattice)"/>
+    <circle cx="1090" cy="0" r="320" fill="url(#glow)"/>
+    <circle cx="110" cy="290" r="280" fill="url(#glow-r)" opacity="0.5"/>
+    <circle cx="150" cy="30" r="200" fill="url(#glow-red)"/>
+    <g fill="none" stroke="#2bd08f" stroke-opacity="0.10" stroke-width="1.5">
+      <rect x="992" y="34" width="162" height="162" rx="18" transform="rotate(45 1073 115)"/>
+      <rect x="962" y="4" width="222" height="222" rx="26" transform="rotate(45 1073 115)" stroke-opacity="0.06"/>
+    </g>
+  </g>
+  <rect x="14" y="14" width="1172" height="252" rx="30" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+  <!-- ===== monogram (right) ===== -->
+  <g>
+    <rect x="1003" y="45" width="140" height="140" rx="36" fill="url(#mono)" stroke="rgba(43,208,143,0.35)" stroke-width="1.4"/>
+    <text x="1073" y="141" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="700" fill="url(#primary)" letter-spacing="-2">AA</text>
+    <circle cx="1128" cy="58" r="7" fill="#03b36e"/>
+    <circle cx="1128" cy="58" r="13" fill="none" stroke="#2bd08f" stroke-opacity="0.35" stroke-width="1.5"/>
+  </g>
+
+  <!-- ===== text block (left) ===== -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="72" y="84" font-size="14.5" font-weight="700" fill="#2bd08f" letter-spacing="3.6">HELLO, I'M</text>
+    <text x="72" y="156" font-size="68" font-weight="700" fill="#ffffff" letter-spacing="-1.6">Arman Az</text>
+    <text x="72" y="196" font-size="18.5" fill="#b9cdc3">Computer Engineering student · Python · Browser extensions &amp; Telegram bots</text>
+
+    <g>
+      <rect x="72" y="220" width="128" height="36" rx="18" fill="rgba(3,179,110,0.15)" stroke="rgba(3,179,110,0.5)" stroke-width="1.2"/>
+      <text x="136" y="243.5" text-anchor="middle" font-size="14" font-weight="700" fill="#2bd08f">Yazd, Iran</text>
+
+      <rect x="212" y="220" width="240" height="36" rx="18" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"/>
+      <text x="332" y="243.5" text-anchor="middle" font-size="14" font-weight="700" fill="#cfdcd5">Chrome · Edge · Firefox</text>
+
+      <rect x="464" y="220" width="212" height="36" rx="18" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1.2"/>
+      <text x="570" y="243.5" text-anchor="middle" font-size="14" font-weight="700" fill="#cfdcd5">Open to collaborate</text>
+    </g>
+  </g>
+</svg>
