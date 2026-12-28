@@ -1,117 +1,99 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Arman Az — Computer Engineering student at Islamic Azad University of Yazd" width="100%">
-</div>
-
-<br>
-
-<div align="center">
-
-[![Telegram](https://img.shields.io/badge/Telegram-@ArmanAZPC-29a1d9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117)](https://t.me/ArmanAZPC)
-[![Instagram](https://img.shields.io/badge/Instagram-@armanaz.44-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117)](https://www.instagram.com/armanaz.44/)
-[![GitHub](https://img.shields.io/badge/GitHub-ArmanAZ44-58a6ff?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/ArmanAZ44)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-armanaz44-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/armanaz44/)
-
-</div>
-
----
-
-## 🧭 &nbsp;About me
-
-I'm **Arman Az** ([@ArmanAZ44](https://github.com/ArmanAZ44)) — a **Computer Engineering** student at **Islamic Azad University of Yazd (IAU Yazd)**, based in **Yazd, Iran**. I started my degree in **December 2026** and I'm currently in my **first semester**.
-
-I learn by building. Right now I'm studying **Python** and programming fundamentals, and alongside that I build **browser extensions** and **Telegram bots** that solve small, real problems — then I document them (mostly in Persian) and publish them as open source.
-
-- 🎓 &nbsp;**Studying** — B.Sc. Computer Engineering @ [IAU Yazd](https://yazd.iau.ir/) · first semester
-- 🔭 &nbsp;**Currently building** — [Fanotech Class Recorder](https://github.com/ArmanAZ44/Fanotech-Recorder), a class recorder for Chrome, Edge & Firefox
-- 🌱 &nbsp;**Currently learning** — Python · programming fundamentals
-- 🧩 &nbsp;**Interested in** — browser extensions · Telegram bots · clean Persian (RTL) UI
-- 📍 &nbsp;**Based in** — Yazd, Iran
-- 💬 &nbsp;**Say hi** — [@ArmanAZPC](https://t.me/ArmanAZPC) on Telegram
-
-<p dir="rtl" align="right">
-  <sub>دانشجوی ترم اول مهندسی کامپیوتر دانشگاه آزاد اسلامی یزد — از دسامبر ۲۰۲۶ شروع کردم و با ساختن یاد می‌گیرم؛ ابزارهای کوچکی می‌سازم که درس‌خواندن و کارهای روزمره را آسان‌تر می‌کنند.</sub>
-</p>
-
----
-
-## 🎓 &nbsp;Education
-
-<img src="assets/iau-yazd-badge.png" alt="Islamic Azad University of Yazd" width="122" align="right">
-
-### B.Sc. Computer Engineering
-
-**[Islamic Azad University of Yazd (IAU Yazd)](https://yazd.iau.ir/)** · Yazd, Iran
-
-- 🗓 &nbsp;**Started** — December 2026
-- 📚 &nbsp;**Status** — First semester · currently studying
-- 🎯 &nbsp;**Focus** — Python · programming fundamentals · problem solving
-
-<br clear="right">
-
----
-
-## 🚀 &nbsp;Featured projects
-
-### [Fanotech Class Recorder](https://github.com/ArmanAZ44/Fanotech-Recorder)
-
-<div align="center">
-  <a href="https://github.com/ArmanAZ44/Fanotech-Recorder">
-    <img src="https://raw.githubusercontent.com/ArmanAZ44/Fanotech-Recorder/main/docs/screenshots/popup-recording.png" alt="Fanotech Class Recorder popup" width="320">
+  <a href="https://github.com/ArmanAZ44">
+    <img src="assets/banner.png" alt="Arman Az — Computer Engineering student at Islamic Azad University of Yazd" width="100%">
   </a>
 </div>
 
 <br>
 
-A browser extension that records **Fanotech** online classes (`fanotech.ir/<class-code>`) with the quality and bitrate **you** choose — and hands you a ready-to-download file when the class ends.
+<div align="center">
 
-- 🎚 &nbsp;**Quality** — 144p · 240p · 360p · 480p · 720p · 1080p, aspect ratio preserved
-- 📶 &nbsp;**Bitrate** — weak / medium / strong for every quality, with an estimated size per hour
-- 🎬 &nbsp;**Formats** — WebM (VP9/VP8 + Opus) and experimental MP4 (H.264/AAC)
-- 🗓 &nbsp;**Jalali timestamps** — filenames and the download page use the Persian calendar and Tehran time: `class_1405-09-29_17-42_720p_medium.webm`
-- 🦊 &nbsp;**Two editions** — Chromium (`tabCapture` + offscreen document) and Firefox (recorder window + `getDisplayMedia`)
-- 💾 &nbsp;**Long classes** — chunks are written to IndexedDB while recording, so memory stays low
-- 🇮🇷 &nbsp;**Persian RTL UI** — Vazirmatn font, dark theme matched to the site
+<a href="https://t.me/ArmanAZPC"><img height="24" src="https://img.shields.io/badge/Telegram-@ArmanAZPC-29a1d9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram"></a>&nbsp;<a href="https://www.linkedin.com/in/armanaz44/"><img height="24" src="https://img.shields.io/badge/LinkedIn-armanaz44-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"></a>&nbsp;<a href="https://www.instagram.com/armanaz.44/"><img height="24" src="https://img.shields.io/badge/Instagram-@armanaz.44-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram"></a>&nbsp;<a href="mailto:ar.azadfar@iau.ir"><img height="24" src="https://img.shields.io/badge/Email-ar.azadfar@iau.ir-58a6ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"></a>
 
-[![Release](https://img.shields.io/github/v/release/ArmanAZ44/Fanotech-Recorder?style=flat-square&label=release&color=7aa2ff&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotech-Recorder/releases/latest)
-[![Install guide](https://img.shields.io/badge/install-guide-7aa2ff?style=flat-square&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotech-Recorder/blob/main/INSTALL.md)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotech-Recorder)
-[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square&labelColor=0d1117)](https://github.com/ArmanAZ44/Fanotech-Recorder/blob/main/LICENSE)
+<br>
 
-### [FA Persian Extension](https://github.com/ArmanAZ44/FA_Persian_Extension)
+<sub><b><a href="#about">About</a></b> &nbsp;&middot;&nbsp; <b><a href="#projects">Projects</a></b> &nbsp;&middot;&nbsp; <b><a href="#bots">Bots</a></b> &nbsp;&middot;&nbsp; <b><a href="#stack">Stack</a></b> &nbsp;&middot;&nbsp; <b><a href="#analytics">Analytics</a></b> &nbsp;&middot;&nbsp; <b><a href="#connect">Connect</a></b></sub>
 
-Brings 8 Persian fonts, smart sizing and per-site RTL to any website — without touching the site's English text. Available for Chrome, Edge, Opera & Firefox (Manifest V3), and published on Mozilla Add-ons.
+</div>
 
-[![Mozilla Add-ons](https://img.shields.io/badge/Mozilla%20Add--ons-install-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white&labelColor=0d1117)](https://addons.mozilla.org/en-US/firefox/addon/fa_persian_extension/)
-[![Source](https://img.shields.io/badge/source-GitHub-58a6ff?style=flat-square&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/ArmanAZ44/FA_Persian_Extension)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=0d1117)](https://github.com/ArmanAZ44/FA_Persian_Extension)
-[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square&labelColor=0d1117)](https://github.com/ArmanAZ44/FA_Persian_Extension/blob/main/LICENSE)
+<p dir="rtl" align="center">
+  <sub>دانشجوی ترم اول مهندسی کامپیوتر دانشگاه آزاد اسلامی یزد — با ساختن یاد می‌گیرم و ابزارهای متن‌باز، افزونه‌های مرورگر و رابط‌های کاربری تمیز فارسی می‌سازم.</sub>
+</p>
 
 ---
 
-## 📦 &nbsp;More projects
+<a id="about"></a>
 
-| Project | What it does | Links |
+## 🧭 &nbsp;About me
+
+<table>
+  <tr>
+    <td width="48%" valign="top">
+
+I'm **Arman Az** ([@ArmanAZ44](https://github.com/ArmanAZ44)), a **Computer Engineering** student at **[Islamic Azad University of Yazd](https://yazd.iau.ir/)** (started **Dec 2026**, first semester), based in **Yazd, Iran**.
+
+I learn by building small, practical software — shipping **browser extensions**, **Telegram bots**, **self-hosted web tools**, and **Persian (RTL) open-source resources** that solve real everyday problems.
+
+- 🎓 &nbsp;**Education** — B.Sc. Computer Engineering @ IAU Yazd
+- 🔭 &nbsp;**Focus** — Browser extensions · Telegram bots · clean RTL UI
+- 🌱 &nbsp;**Learning** — Python 3 · data structures · algorithms · Git
+- 🌍 &nbsp;**Language** — Bilingual Persian / English docs & interfaces
+- 💬 &nbsp;**Reach out** — [@ArmanAZPC](https://t.me/ArmanAZPC) on Telegram
+
+    </td>
+    <td width="52%" valign="middle" align="center">
+      <img src="assets/profile-card.png" alt="arman_az.py profile snippet" width="100%">
+    </td>
+  </tr>
+</table>
+
+---
+
+<a id="projects"></a>
+
+## 🚀 &nbsp;Featured projects
+
+<div align="center">
+  <a href="https://github.com/ArmanAZ44/FA_Persian_Extension"><img src="assets/card-fa-persian.png" alt="FA Persian Extension" width="48.5%"></a>&nbsp;<a href="https://github.com/ArmanAZ44/Fanotech-Recorder"><img src="assets/card-fanotech.png" alt="Fanotech Class Recorder" width="48.5%"></a>
+</div>
+
+<p align="center">
+  <a href="https://github.com/ArmanAZ44/AZpanel"><img src="assets/card-azpanel.png" alt="AZ Panel" width="48.5%"></a>&nbsp;<a href="https://github.com/ArmanAZ44/30-Days-Of-Python-Persian"><img src="assets/card-python-fa.png" alt="30 Days of Python (Persian)" width="48.5%"></a>
+</p>
+
+| Project | Overview | Stack | Quick Links |
+|---|---|---|---|
+| **[FA&nbsp;Persian&nbsp;Extension](https://github.com/ArmanAZ44/FA_Persian_Extension)** | 8 Persian fonts, smart sizing & per-site RTL without touching English text. | `JS` `MV3` | [Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fa_persian_extension/) · [v2.0.0](https://github.com/ArmanAZ44/FA_Persian_Extension/releases/latest) |
+| **[Fanotech&nbsp;Recorder](https://github.com/ArmanAZ44/Fanotech-Recorder)** | Records Fanotech online classes (144p–1080p) with bitrate control, IndexedDB chunking & Jalali timestamps. | `JS` `MV3` | [Add-ons](https://addons.mozilla.org/en-US/firefox/addon/fanotech-recorder/) · [v1.0.0](https://github.com/ArmanAZ44/Fanotech-Recorder/releases/latest) |
+| **[AZ&nbsp;Panel](https://github.com/ArmanAZ44/AZpanel)** | Single-port multi-protocol proxy multiplexer (`sing-box 1.14` + `Xray-core 26`), Dark+Mint FA/EN UI & 7-stage SHA-256 updater. | `Node.js` `Docker` | [Repo](https://github.com/ArmanAZ44/AZpanel) · [v4.0.6](https://github.com/ArmanAZ44/AZpanel/releases/latest) |
+| **[30&nbsp;Days&nbsp;of&nbsp;Python&nbsp;(FA)](https://github.com/ArmanAZ44/30-Days-Of-Python-Persian)** | Rewritten RTL Persian edition of [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python), updated for Python 3.15.3 with 29 dark-mode posters. | `Python` `Docs` | [Day&nbsp;01](https://github.com/ArmanAZ44/30-Days-Of-Python-Persian/blob/main/lessons/01_introduction.md) · [Repo](https://github.com/ArmanAZ44/30-Days-Of-Python-Persian) |
+
+---
+
+<a id="bots"></a>
+
+## 🤖 &nbsp;Telegram bots
+
+| Bot | Description | Launch |
 |---|---|---|
-| **AZ Downloader** | A Telegram bot I build and maintain. | [@AZdownloaderbot](https://t.me/AZdownloaderbot) |
-| **Magic Shop** | A Telegram bot project. | [@Magicshop0613_bot](https://t.me/Magicshop0613_bot) |
+| **AZ Downloader** | A Telegram bot I build and maintain. | <a href="https://t.me/AZdownloaderbot"><img src="https://img.shields.io/badge/@AZdownloaderbot-29a1d9?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117" alt="@AZdownloaderbot"></a> |
+| **Magic Shop** | A Telegram bot project. | <a href="https://t.me/Magicshop0613_bot"><img src="https://img.shields.io/badge/@Magicshop0613__bot-29a1d9?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117" alt="@Magicshop0613_bot"></a> |
 
 ---
 
-## 🧰 &nbsp;Tools & technologies
+<a id="stack"></a>
+
+## 🧰 &nbsp;Tech stack
 
 <div align="center">
 
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d1117)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117)](https://www.python.org/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0d1117)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0d1117)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0d1117)](https://nodejs.org/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117)](https://git-scm.com/)
+<p><strong>Languages &amp; Runtime</strong></p>
 
-[![Chrome](https://img.shields.io/badge/Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117)](https://www.google.com/chrome/)
-[![Edge](https://img.shields.io/badge/Edge-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white&labelColor=0d1117)](https://www.microsoft.com/edge)
-[![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=0d1117)](https://www.mozilla.org/firefox/)
-[![WebExtensions](https://img.shields.io/badge/WebExtensions-7aa2ff?style=for-the-badge&logo=mozilla&logoColor=white&labelColor=0d1117)](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions)
+<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117" alt="Python"></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d1117" alt="JavaScript"></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0d1117" alt="HTML5"></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0d1117" alt="CSS3"></a>&nbsp;<a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0d1117" alt="Node.js"></a>&nbsp;<a href="https://expressjs.com/"><img src="https://img.shields.io/badge/Express-1f6feb?style=for-the-badge&logo=express&logoColor=white&labelColor=0d1117" alt="Express"></a>
+
+<p><strong>Browsers, Extensions &amp; Tools</strong></p>
+
+<a href="https://www.google.com/chrome/"><img src="https://img.shields.io/badge/Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Chrome"></a>&nbsp;<a href="https://www.microsoft.com/edge"><img src="https://img.shields.io/badge/Edge-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white&labelColor=0d1117" alt="Edge"></a>&nbsp;<a href="https://www.mozilla.org/firefox/"><img src="https://img.shields.io/badge/Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white&labelColor=0d1117" alt="Firefox"></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions"><img src="https://img.shields.io/badge/WebExtensions-58a6ff?style=for-the-badge&logo=mozilla&logoColor=white&labelColor=0d1117" alt="WebExtensions"></a>&nbsp;<a href="https://git-scm.com/"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117" alt="Git"></a>&nbsp;<a href="https://github.com/ArmanAZ44"><img src="https://img.shields.io/badge/GitHub-24292f?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub"></a>&nbsp;<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117" alt="Docker"></a>
 
 </div>
 
@@ -119,34 +101,52 @@ Brings 8 Persian fonts, smart sizing and per-site RTL to any website — without
 
 ## 🌱 &nbsp;Currently learning
 
-- 🐍 &nbsp;**Python** — syntax, problem solving and small automation scripts
-- 🧠 &nbsp;**Programming fundamentals** — data structures, algorithms and clean code
--  **Git & GitHub** - branches, pull requests and collaborative workflows
+- 🐍 &nbsp;**Python** — syntax, problem solving & small automation scripts
+- 🧠 &nbsp;**Programming fundamentals** — data structures, algorithms & clean code
+- 🌿 &nbsp;**Git & GitHub** — branches, pull requests & collaborative workflows
 
 ---
 
-## 📊 &nbsp;GitHub at a glance
+<a id="analytics"></a>
+
+## 📊 &nbsp;GitHub analytics
+
+<div align="center">
+  <img src="assets/stats-card.png" alt="Arman Az GitHub Snapshot and Top Languages" width="100%">
+</div>
+
+<br>
 
 <div align="center">
   <a href="https://github.com/ArmanAZ44">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=ArmanAZ44&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2ff&icon_color=7aa2ff&text_color=c9d1d9" alt="Arman Az's GitHub stats">
+    <img src="https://streak-stats.demolab.com/?user=ArmanAZ44&hide_border=true&background=0D1117&stroke=1F2937&ring=58A6FF&fire=3DF5A7&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=14&disable_animations=true" alt="GitHub Streak" height="175">
   </a>
+</div>
+
+<br>
+
+<div align="center">
   <a href="https://github.com/ArmanAZ44">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArmanAZ44&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7aa2ff&text_color=c9d1d9" alt="Top languages">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArmanAZ44&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=3df5a7&area=true&area_color=58a6ff&hide_border=true&radius=14&title_color=58a6ff&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" width="100%">
   </a>
 </div>
 
 ---
 
-## 📫 &nbsp;Connect with me
+<a id="connect"></a>
+
+## 📫 &nbsp;Connect
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-@ArmanAZPC-29a1d9?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117)](https://t.me/ArmanAZPC)
-[![Instagram](https://img.shields.io/badge/Instagram-@armanaz.44-E4405F?style=flat-square&logo=instagram&logoColor=white&labelColor=0d1117)](https://www.instagram.com/armanaz.44/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-armanaz44-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/armanaz44/)
-[![Email](https://img.shields.io/badge/Email-ar.azadfar@iau.ir-58a6ff?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:ar.azadfar@iau.ir)
+<a href="https://t.me/ArmanAZPC"><img src="https://img.shields.io/badge/Telegram-@ArmanAZPC-29a1d9?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117" alt="Telegram"></a>&nbsp;<a href="https://www.linkedin.com/in/armanaz44/"><img src="https://img.shields.io/badge/LinkedIn-armanaz44-0a66c2?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn"></a>&nbsp;<a href="https://www.instagram.com/armanaz.44/"><img src="https://img.shields.io/badge/Instagram-@armanaz.44-E4405F?style=flat-square&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram"></a>&nbsp;<a href="mailto:ar.azadfar@iau.ir"><img src="https://img.shields.io/badge/Email-ar.azadfar@iau.ir-58a6ff?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email"></a>
 
-<sub>Yazd, Iran · Computer Engineering student at IAU Yazd · Building small tools that make studying and everyday life a little easier.</sub>
+<br>
+
+<sub>Yazd, Iran &middot; Computer Engineering student at IAU Yazd &middot; Building small tools that make studying and everyday life a little easier.</sub>
+
+<p dir="rtl" align="center">
+  <sub>ساخته‌شده با علاقه به کدنویسی تمیز و ابزارهای کاربردی فارسی</sub>
+</p>
 
 </div>
