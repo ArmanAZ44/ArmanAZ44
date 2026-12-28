@@ -121,6 +121,7 @@ Brings 8 Persian fonts, smart sizing and per-site RTL to any website — without
 
 - 🐍 &nbsp;**Python** — syntax, problem solving and small automation scripts
 - 🧠 &nbsp;**Programming fundamentals** — data structures, algorithms and clean code
+-  **Git & GitHub** - branches, pull requests and collaborative workflows
 
 ---
 
