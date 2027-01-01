@@ -29,10 +29,10 @@ I'm a **first-term Computer Engineering student** at **Islamic Azad University, 
 ## 🎓 Education
 
 <div align="center">
-  <img src="assets/iau-yazd-badge.png" alt="Islamic Azad University, Yazd Branch" width="420">
+  <img src="assets/iau-yazd-badge.png" alt="Islamic Azad University, Yazd Branch" width="96">
+  <br>
+  <strong>B.Sc. Computer Engineering</strong> — Islamic Azad University, Yazd Branch · First term (started Dec 2026)
 </div>
-
-**B.Sc. Computer Engineering** — Islamic Azad University, Yazd Branch · First term (started Dec 2026)
 
 ---
 
