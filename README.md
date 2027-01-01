@@ -21,7 +21,7 @@ I'm a **first-term Computer Engineering student** at **Islamic Azad University, 
 
 - 🎓 **Studying** — B.Sc. Computer Engineering, Islamic Azad University, Yazd Branch (first term)
 - 🌱 **Currently learning** — Python (beginner, still learning) · Git & GitHub (currently learning)
-- 🧩 **Interested in** — browser extensions · Telegram bots · clean Persian (RTL) UI
+- 🧩 **Interested in** — browser extensions · Telegram bots · Windows desktop tools · clean Persian (RTL) UI
 - 📍 **Based in** — Yazd, Iran
 
 ---
@@ -39,6 +39,10 @@ I'm a **first-term Computer Engineering student** at **Islamic Azad University, 
 ## 🚀 Projects
 
 <p align="center">
+  <a href="https://github.com/ArmanAZ44/t-drive"><img src="assets/card-tdrive.png" alt="T-Drive — Windows 11 Telegram Cloud Drive" width="56%"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ArmanAZ44/FA_Persian_Extension"><img src="assets/card-fa-persian.png" alt="FA Persian Extension" width="48.5%"></a>
   <a href="https://github.com/ArmanAZ44/Fanotech-Recorder"><img src="assets/card-fanotech.png" alt="Fanotech Recorder" width="48.5%"></a>
 </p>
@@ -52,6 +56,7 @@ The technologies named below are the **project technologies I'm exploring** with
 
 | Project | What it does | Project technologies (exploring) |
 |---|---|---|
+| [T-Drive](https://github.com/ArmanAZ44/t-drive) | Unofficial Windows 10/11 desktop app that mounts Telegram Saved Messages as a cloud drive (`T:`), with an offline WinFsp installer, bilingual FA/EN Fluent 2 UI, multi-account isolation, and optional E2EE. ([v1.0.1](https://github.com/ArmanAZ44/t-drive/releases/latest)) | Rust · Tauri 2 · React 19 · WinFsp |
 | [Fanotech Class Recorder](https://github.com/ArmanAZ44/Fanotech-Recorder) | Browser extension to record Fanotech online classes in Chrome, Edge and Firefox, with selectable quality (144p–1080p), bitrate control, and Jalali/Tehran timestamps. | JavaScript · Manifest V3 |
 | [FA Persian Extension](https://github.com/ArmanAZ44/FA_Persian_Extension) | 8 Persian fonts, smart sizing and per-site RTL for any website — without changing the site's English text. | JavaScript · Manifest V3 |
 | [AZ Panel](https://github.com/ArmanAZ44/AZpanel) | A single-port multi-protocol proxy multiplexer project with a Persian/English UI, built with AI assistance while learning. | Shell · sing-box · Xray-core |
