@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Arman Az — Computer Engineering student at Islamic Azad University of Yazd" width="100%">
+  <img src="assets/media-generation-edit-this-github-profile-banne-0-1ef9bdf4-884e-4c9a-98d3-af656039df30.webp" alt="Arman Az — Computer Engineering student at Islamic Azad University of Yazd" width="100%">
 </div>
 
 <div align="center">
